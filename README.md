@@ -9,6 +9,9 @@ Secure desktop app automating trading alerts (e.g., TradingView/newsletters) int
 ## Availability
 - Mac App Store and Microsoft Store
 
+## License
+- Email Trader is distributed under a commercial license granted by Interactive Brokers
+
 ## Launch
 - Price: $10/month (introductory offer) as of Sept. 2025.
 - Demos: [YouTube 'Email TRADER'](https://youtube.com/@EmailTRADER).
